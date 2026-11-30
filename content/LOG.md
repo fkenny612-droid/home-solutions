@@ -43,3 +43,8 @@ date | project | theme | channels
 2026-11-27 | Truck Loads | Business customers: move offices/stores over the December shutdown | FB/IG x3 (carousel, Reel), LinkedIn
 2026-11-27 | Connected Assets | Use the shutdown to service equipment; track service dates | LinkedIn, FB/IG x3
 2026-11-27 | Connected Media | Gyms/studios: screens for the January rush and member retention | FB/IG x3 (carousel, Reel), LinkedIn
+2026-11-30 | Easy Fix | Providers: WhatsApp Business setup before December (away messages, quick replies, labels) | FB/IG x3 (carousel, Reel), LinkedIn
+2026-11-30 | Finesse Connect | Festive markets/pop-ups: card machine and Wi-Fi connectivity with backup | FB/IG x3 (carousel, Reel), LinkedIn
+2026-11-30 | Truck Loads | Drivers/owners: summer tyre checks (check cold, no overloading) | FB/IG x3 (carousel, Reel), LinkedIn
+2026-11-30 | Connected Assets | Farms: track machinery, tools and service dates (tractor sales down) | LinkedIn, FB/IG x3
+2026-11-30 | Connected Media | Car dealerships: showroom screens for offers, stock and EV explainers (Naamsa Oct) | LinkedIn, FB/IG x3
