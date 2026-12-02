@@ -48,3 +48,8 @@ date | project | theme | channels
 2026-11-30 | Truck Loads | Drivers/owners: summer tyre checks (check cold, no overloading) | FB/IG x3 (carousel, Reel), LinkedIn
 2026-11-30 | Connected Assets | Farms: track machinery, tools and service dates (tractor sales down) | LinkedIn, FB/IG x3
 2026-11-30 | Connected Media | Car dealerships: showroom screens for offers, stock and EV explainers (Naamsa Oct) | LinkedIn, FB/IG x3
+2026-12-02 | Easy Fix | Homeowners: gate motor, electric fence and alarm battery check before the holidays | FB/IG x3 (carousel, Reel), LinkedIn (providers)
+2026-12-02 | Finesse Connect | Schools: CCTV, access control and Wi-Fi upgrades in the holidays (reopen 13 Jan) | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-02 | Truck Loads | Customers: January moves — book before the New Year rush | FB/IG x3 (carousel, Reel), LinkedIn (rental agents)
+2026-12-02 | Connected Assets | IT disposal at year-end: wipe, certify, record (POPIA) | LinkedIn, FB/IG x3
+2026-12-02 | Connected Media | Pharmacies: dispensary waiting-area screens (services, summer health, festive hours) | FB/IG x3 (carousel, Reel), LinkedIn
