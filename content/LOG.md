@@ -53,3 +53,8 @@ date | project | theme | channels
 2026-12-02 | Truck Loads | Customers: January moves — book before the New Year rush | FB/IG x3 (carousel, Reel), LinkedIn (rental agents)
 2026-12-02 | Connected Assets | IT disposal at year-end: wipe, certify, record (POPIA) | LinkedIn, FB/IG x3
 2026-12-02 | Connected Media | Pharmacies: dispensary waiting-area screens (services, summer health, festive hours) | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-04 | Easy Fix | Providers: holiday emergency cover — standby days, clear after-hours rates, insurer paperwork | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-04 | Finesse Connect | Residential estates/complexes: notice screens, access control, CCTV, backup over the holidays | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-04 | Truck Loads | Drivers/owners: payment fraud — verify bank-detail changes, fake load fees (Interpol/SABRIC) | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-04 | Connected Assets | Company vehicles: licence disc, roadworthy and service dates (RTMC 2.25m discs) | LinkedIn, FB/IG x3
+2026-12-04 | Connected Media | Retail: schedule back-to-school campaigns now (2027 school fee hikes) | FB/IG x3 (carousel, Reel), LinkedIn
