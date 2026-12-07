@@ -58,3 +58,8 @@ date | project | theme | channels
 2026-12-04 | Truck Loads | Drivers/owners: payment fraud — verify bank-detail changes, fake load fees (Interpol/SABRIC) | FB/IG x3 (carousel, Reel), LinkedIn
 2026-12-04 | Connected Assets | Company vehicles: licence disc, roadworthy and service dates (RTMC 2.25m discs) | LinkedIn, FB/IG x3
 2026-12-04 | Connected Media | Retail: schedule back-to-school campaigns now (2027 school fee hikes) | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-07 | Easy Fix | Homeowners: full house — keep drains and toilets flowing (wipes, braai fat, strainers) | FB/IG x3 (carousel, Reel), LinkedIn (providers)
+2026-12-07 | Finesse Connect | Doctors' rooms/clinics: backup connectivity, UPS, surge protection, separate patient Wi-Fi | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-07 | Truck Loads | Customers: going home for December — send fridges, beds, building materials ahead | FB/IG x3 (Reel, carousel), LinkedIn (retailers)
+2026-12-07 | Connected Assets | Hotels/lodges/guesthouses: room-by-room assets through peak season | LinkedIn, FB/IG x3
+2026-12-07 | Connected Media | Estate agents in holiday towns: window screens showing listings 24/7 | FB/IG x3 (Reel), LinkedIn
