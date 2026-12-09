@@ -26,7 +26,7 @@
     },
     "android": {
       "package": "co.za.easyfix.app",
-      "versionCode": 3,
+      "versionCode": 4,
       "googleServicesFile": "./google-services.json",
       "adaptiveIcon": {
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -43,6 +43,7 @@
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
+      "./plugins/withSceneLifecycle",
       "expo-router",
       "expo-font",
       "expo-location",
