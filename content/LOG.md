@@ -63,3 +63,8 @@ date | project | theme | channels
 2026-12-07 | Truck Loads | Customers: going home for December — send fridges, beds, building materials ahead | FB/IG x3 (Reel, carousel), LinkedIn (retailers)
 2026-12-07 | Connected Assets | Hotels/lodges/guesthouses: room-by-room assets through peak season | LinkedIn, FB/IG x3
 2026-12-07 | Connected Media | Estate agents in holiday towns: window screens showing listings 24/7 | FB/IG x3 (Reel), LinkedIn
+2026-12-09 | Easy Fix | Providers: protect tools from bakkie theft over the holidays | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-09 | Finesse Connect | Book January installs before the December break | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-09 | Truck Loads | Drivers/owners: December fuel — petrol down R3.52, diesel barely moved (levy relief cut, ends 5 Jan) | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-09 | Connected Assets | Quiet week between Christmas and New Year: set up the asset register | LinkedIn, FB/IG x3
+2026-12-09 | Connected Media | Hotel/lodge lobby screens answering guests' common questions | FB/IG x3 (carousel, Reel), LinkedIn
