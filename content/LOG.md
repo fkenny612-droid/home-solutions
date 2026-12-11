@@ -68,3 +68,8 @@ date | project | theme | channels
 2026-12-09 | Truck Loads | Drivers/owners: December fuel — petrol down R3.52, diesel barely moved (levy relief cut, ends 5 Jan) | FB/IG x3 (carousel, Reel), LinkedIn
 2026-12-09 | Connected Assets | Quiet week between Christmas and New Year: set up the asset register | LinkedIn, FB/IG x3
 2026-12-09 | Connected Media | Hotel/lodge lobby screens answering guests' common questions | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-11 | Easy Fix | Homeowners: storm-season surge protection (DB arrester, unplug, insurance) | FB/IG x3 (carousel, Reel), LinkedIn (providers)
+2026-12-11 | Finesse Connect | Sports bars/restaurants: screens, sound, Wi-Fi and backup for the Proteas' Test summer | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-11 | Truck Loads | Business customers: restock before suppliers close (cut-offs ~23 Dec, reopen early Jan) | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-11 | Connected Assets | Retail branches: card machines, handhelds, displays after peak season | LinkedIn, FB/IG x3
+2026-12-11 | Connected Media | Churches: Christmas/New Year service times and announcements on screen | FB/IG x3 (carousel), LinkedIn
