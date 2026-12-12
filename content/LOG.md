@@ -73,4 +73,4 @@ date | project | theme | channels
 2026-12-11 | Truck Loads | Business customers: restock before suppliers close (cut-offs ~23 Dec, reopen early Jan) | FB/IG x3 (carousel, Reel), LinkedIn
 2026-12-11 | Connected Assets | Retail branches: card machines, handhelds, displays after peak season | LinkedIn, FB/IG x3
 2026-12-11 | Connected Media | Churches: Christmas/New Year service times and announcements on screen | FB/IG x3 (carousel), LinkedIn
-| 2026-12-12 | Easy Fix | providers | Provider onboarding explainer videos (5) | provider-videos-2026-12-12.md |
+2026-12-12 | Easy Fix | Providers: onboarding explainers (how it works, documents, profile, first job, getting paid) | Reels x5 (provider-videos-2026-12-12.md)
