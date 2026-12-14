@@ -74,3 +74,8 @@ date | project | theme | channels
 2026-12-11 | Connected Assets | Retail branches: card machines, handhelds, displays after peak season | LinkedIn, FB/IG x3
 2026-12-11 | Connected Media | Churches: Christmas/New Year service times and announcements on screen | FB/IG x3 (carousel), LinkedIn
 2026-12-12 | Easy Fix | Providers: onboarding explainers (how it works, documents, profile, first job, getting paid) | Reels x5 (provider-videos-2026-12-12.md)
+2026-12-14 | Easy Fix | Providers: fake proof-of-payment scams — check the banking app, not the screenshot | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-14 | Finesse Connect | Storm season: surge protection for CCTV, network and card machines (data lines too) | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-14 | Truck Loads | Drivers/owners: roadblock-ready — weight, load securing, paperwork, 80 km/h | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-14 | Connected Assets | Shutdown security: record what's on site (serials, photos, locations) before you lock up | LinkedIn, FB/IG x3
+2026-12-14 | Connected Media | Restaurants/takeaways: prices moving (CPI 5.2% Oct) — update menu boards in minutes | FB/IG x3 (carousel, Reel), LinkedIn
