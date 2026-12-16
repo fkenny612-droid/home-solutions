@@ -79,3 +79,8 @@ date | project | theme | channels
 2026-12-14 | Truck Loads | Drivers/owners: roadblock-ready — weight, load securing, paperwork, 80 km/h | FB/IG x3 (carousel, Reel), LinkedIn
 2026-12-14 | Connected Assets | Shutdown security: record what's on site (serials, photos, locations) before you lock up | LinkedIn, FB/IG x3
 2026-12-14 | Connected Media | Restaurants/takeaways: prices moving (CPI 5.2% Oct) — update menu boards in minutes | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-16 | Easy Fix | Homeowners: pool season under water restrictions — leak bucket test, cover, pump electrics, child safety | FB/IG x3 (carousel, Reel), LinkedIn (providers)
+2026-12-16 | Finesse Connect | Before the shutdown: test CCTV remote view, recording, alarm alerts, contacts, backup power | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-16 | Truck Loads | Customers: rainwater tanks under eThekwini restrictions — tank, stand and pump home in one trip | FB/IG x3 (carousel, Reel), LinkedIn (hardware/tank suppliers)
+2026-12-16 | Connected Assets | February year-end: 4-week January asset verification plan | LinkedIn, FB/IG x3
+2026-12-16 | Connected Media | Schools reopen 13 Jan 2027: foyer and staff-room screens for the first week | FB/IG x3 (carousel, Reel), LinkedIn
