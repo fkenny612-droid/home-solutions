@@ -84,3 +84,8 @@ date | project | theme | channels
 2026-12-16 | Truck Loads | Customers: rainwater tanks under eThekwini restrictions — tank, stand and pump home in one trip | FB/IG x3 (carousel, Reel), LinkedIn (hardware/tank suppliers)
 2026-12-16 | Connected Assets | February year-end: 4-week January asset verification plan | LinkedIn, FB/IG x3
 2026-12-16 | Connected Media | Schools reopen 13 Jan 2027: foyer and staff-room screens for the first week | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-18 | Easy Fix | Providers: storm weekend lightning safety — off the roof when thunder roars, customer message | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-18 | Finesse Connect | Cybersecurity before the shutdown: passwords, 2FA, backups, guest Wi-Fi (Sophos SA 2026, ports attack) | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-18 | Truck Loads | Drivers/owners: driving through summer thunderstorms — speed, following distance, flooded roads, hail | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-18 | Connected Assets | Construction: plant and tools over the builders' holiday (site vs yard, serials, who has what) | LinkedIn, FB/IG x3
+2026-12-18 | Connected Media | Retail: value-focused shoppers (Oct retail +2.1%) — value screens, scheduled January sales | FB/IG x3 (carousel, Reel), LinkedIn
