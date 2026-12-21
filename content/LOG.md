@@ -89,3 +89,8 @@ date | project | theme | channels
 2026-12-18 | Truck Loads | Drivers/owners: driving through summer thunderstorms — speed, following distance, flooded roads, hail | FB/IG x3 (carousel, Reel), LinkedIn
 2026-12-18 | Connected Assets | Construction: plant and tools over the builders' holiday (site vs yard, serials, who has what) | LinkedIn, FB/IG x3
 2026-12-18 | Connected Media | Retail: value-focused shoppers (Oct retail +2.1%) — value screens, scheduled January sales | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-21 | Easy Fix | Homeowners: Christmas cooking on gas — legal refills, soap leak test, hose, flame, cylinder placement | FB/IG x3 (carousel, Reel), LinkedIn (providers)
+2026-12-21 | Finesse Connect | First day back in January: 15-minute tech check (CCTV, internet, card machines, UPS, alarm) | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-21 | Truck Loads | Customers: New Year clear-out — garden refuse, old furniture, rubble to the tip in one trip | FB/IG x3 (carousel, Reel), LinkedIn (property managers)
+2026-12-21 | Connected Assets | Company phones and laptops on leave: who has what, serials/IMEI, remote lock, loss reporting | LinkedIn, FB/IG x3
+2026-12-21 | Connected Media | Universities/colleges: January 2027 registration — "online only, no walk-ins" on campus screens | FB/IG x3 (carousel, Reel), LinkedIn
