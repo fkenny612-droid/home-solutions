@@ -94,3 +94,8 @@ date | project | theme | channels
 2026-12-21 | Truck Loads | Customers: New Year clear-out — garden refuse, old furniture, rubble to the tip in one trip | FB/IG x3 (carousel, Reel), LinkedIn (property managers)
 2026-12-21 | Connected Assets | Company phones and laptops on leave: who has what, serials/IMEI, remote lock, loss reporting | LinkedIn, FB/IG x3
 2026-12-21 | Connected Media | Universities/colleges: January 2027 registration — "online only, no walk-ins" on campus screens | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-23 | Easy Fix | Providers: quiet week — set up/tidy Google Business Profile (category, service area, photos, reviews) | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-23 | Finesse Connect | New Year's Eve venue readiness: CCTV, panic buttons, backup power, card machines, licence | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-23 | Truck Loads | Drivers/owners: January restart — PrDP/licence/disc/insurance dates, diesel levy back on 6 Jan | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-23 | Connected Assets | February year-end: SARS wear-and-tear claims depend on the asset register (IN47, small items) | LinkedIn, FB/IG x3
+2026-12-23 | Connected Media | Fuel stations: 6 Jan price change — scheduled forecourt and shop screen updates | FB/IG x3 (carousel, Reel), LinkedIn
