@@ -99,3 +99,8 @@ date | project | theme | channels
 2026-12-23 | Truck Loads | Drivers/owners: January restart — PrDP/licence/disc/insurance dates, diesel levy back on 6 Jan | FB/IG x3 (carousel, Reel), LinkedIn
 2026-12-23 | Connected Assets | February year-end: SARS wear-and-tear claims depend on the asset register (IN47, small items) | LinkedIn, FB/IG x3
 2026-12-23 | Connected Media | Fuel stations: 6 Jan price change — scheduled forecourt and shop screen updates | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-25 | Easy Fix | Homeowners: after the KZN storms — 10-minute home check (ceilings, roof, gutters, DB), photos for insurance | FB/IG x3 (carousel, Reel), LinkedIn (providers)
+2026-12-25 | Finesse Connect | Holiday-rental hosts: guest Wi-Fi, per-guest access codes, outdoor-only CCTV, router backup | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-25 | Truck Loads | Customers: schools reopen 13 Jan — desks, textbooks, uniform stock delivered before term | FB/IG x3 (carousel, Reel), LinkedIn (school managers/suppliers)
+2026-12-25 | Connected Assets | Schools: devices and projectors checked and issued before 13 Jan (11 Jan teacher day) | LinkedIn, FB/IG x3
+2026-12-25 | Connected Media | Medical/dental practices: January medical-aid changes — waiting-room screens for front-desk FAQs | FB/IG x3 (carousel, Reel), LinkedIn
