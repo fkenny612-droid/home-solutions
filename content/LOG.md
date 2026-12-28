@@ -104,3 +104,8 @@ date | project | theme | channels
 2026-12-25 | Truck Loads | Customers: schools reopen 13 Jan — desks, textbooks, uniform stock delivered before term | FB/IG x3 (carousel, Reel), LinkedIn (school managers/suppliers)
 2026-12-25 | Connected Assets | Schools: devices and projectors checked and issued before 13 Jan (11 Jan teacher day) | LinkedIn, FB/IG x3
 2026-12-25 | Connected Media | Medical/dental practices: January medical-aid changes — waiting-room screens for front-desk FAQs | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-28 | Easy Fix | Providers: set 2027 rates — true job cost, call-out/travel zones, tell customers up front (CPI 5.4%, diesel +57.5%) | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-28 | Finesse Connect | No load shedding ≠ no outages: UPS test, batteries, cameras and card machines on backup (load reduction KZN) | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-28 | Truck Loads | Drivers/owners: early-January return traffic on the N3 — plan around peaks, rest, fill the return leg | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-28 | Connected Assets | January new starters: issue devices/access cards with a record from day one | LinkedIn, FB/IG x3
+2026-12-28 | Connected Media | Office/site screens for 2027 internal comms: goals, welcomes, safety, shift workers | FB/IG x3 (carousel, Reel), LinkedIn
