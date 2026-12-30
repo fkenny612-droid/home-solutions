@@ -109,3 +109,8 @@ date | project | theme | channels
 2026-12-28 | Truck Loads | Drivers/owners: early-January return traffic on the N3 — plan around peaks, rest, fill the return leg | FB/IG x3 (carousel, Reel), LinkedIn
 2026-12-28 | Connected Assets | January new starters: issue devices/access cards with a record from day one | LinkedIn, FB/IG x3
 2026-12-28 | Connected Media | Office/site screens for 2027 internal comms: goals, welcomes, safety, shift workers | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-30 | Easy Fix | Homeowners: New Year 2027 home maintenance calendar (season by season, four phone reminders) | FB/IG x3 (carousel, Reel), LinkedIn (providers)
+2026-12-30 | Finesse Connect | Gyms/studios January rush: access control, member Wi-Fi, parking CCTV, backup power, payments | FB/IG x3 (carousel, Reel), LinkedIn
+2026-12-30 | Truck Loads | Customers: big items bought/sold online in January — truck collection, sellers verify payment | FB/IG x3 (carousel, Reel), LinkedIn (furniture dealers)
+2026-12-30 | Connected Assets | Solar, inverters, batteries and UPS as assets: serials, install dates, warranty terms, service (8 GW rooftop) | LinkedIn, FB/IG x3
+2026-12-30 | Connected Media | Hardware/builders' merchants: builders back in January — counter screens for specials, stock, delivery cut-offs | FB/IG x3 (carousel, Reel), LinkedIn
