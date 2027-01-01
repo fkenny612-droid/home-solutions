@@ -114,3 +114,8 @@ date | project | theme | channels
 2026-12-30 | Truck Loads | Customers: big items bought/sold online in January — truck collection, sellers verify payment | FB/IG x3 (carousel, Reel), LinkedIn (furniture dealers)
 2026-12-30 | Connected Assets | Solar, inverters, batteries and UPS as assets: serials, install dates, warranty terms, service (8 GW rooftop) | LinkedIn, FB/IG x3
 2026-12-30 | Connected Media | Hardware/builders' merchants: builders back in January — counter screens for specials, stock, delivery cut-offs | FB/IG x3 (carousel, Reel), LinkedIn
+2027-01-01 | Easy Fix | Providers: tidy books for 2027 — receipts, invoices, set aside tax, provisional tax due Fri 26 Feb | FB/IG x3 (carousel, Reel), LinkedIn
+2027-01-01 | Finesse Connect | Summer heat: network cupboards, routers and NVRs overheating — ventilation, dust, placement | FB/IG x3 (carousel, Reel), LinkedIn
+2027-01-01 | Truck Loads | Drivers/owners: summer heat — coolant, gauge on climbs, hydration, breaks, perishable loads | FB/IG x3 (carousel, Reel), LinkedIn
+2027-01-01 | Connected Assets | Aircons in a hot summer: location, serials, service dates, warranties tracked | LinkedIn, FB/IG x3
+2027-01-01 | Connected Media | Salons/barbers: back-to-school rush — price list, booking QR, wait times, products on screen | FB/IG x3 (carousel, Reel), LinkedIn
